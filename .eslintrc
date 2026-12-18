@@ -1,15 +1,11 @@
 {
   "extends": [
-    "eslint:recommended",
-    "plugin:flowtype/recommended"
+    "eslint:recommended"
   ],
   "env": {
     "es6": true
   },
   "parser": "@babel/eslint-parser",
-  "plugins": [
-    "flowtype"
-  ],
   "ignorePatterns": [
     "lib/",
     "node_modules/",
@@ -18,8 +14,6 @@
     "__tests-built__",
     "coverage/",
     ".nyc_output/",
-    "flow-typed/",
-    "flow/",
   ],
   "overrides": [
     {
