@@ -17,7 +17,7 @@
     "test": "npm run tests-only",
     "build:tests": "npm run build && rimraf __tests-built__ && BABEL_ENV=test babel __tests__ --out-dir __tests-built__",
     "tests-built": "nyc tape '__tests-built__/**/*.js'",
-    "tests-only": "nyc tape -r @babel/register '__tests__/**/*.js'",
+    "tests-only": "nyc tape '__tests__/**/*.js'",
     "prepack": "npm run build",
     "changeset:version": "node .changeset/links.js && pnpm version -r --no-git-checks && node .changeset/verify.js",
     "changeset:publish": "pnpm publish -r --access public --no-git-checks --report-summary; status=$?; jq -c '.publishedPackages[] | {type: \"git-tag\", packageName: .name, tag: \"\\(.name)@\\(.version)\"}' pnpm-publish-summary.json >> \"$CHANGESETS_OUTPUT\" && exit $status"

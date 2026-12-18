@@ -2,7 +2,7 @@ import test from 'tape';
 import inspect from 'object-inspect';
 import deepEqual from 'deep-equal-json';
 
-import AXObjectsMap from 'axobject-query/src/AXObjectsMap';
+import AXObjectsMap from '../../src/AXObjectsMap.js';
 
 const entriesList = [
   ["AbbrRole", {relatedConcepts: [{module: 'HTML',concept: {name: 'abbr',},},],type: 'structure',}],

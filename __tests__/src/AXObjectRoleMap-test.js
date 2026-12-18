@@ -2,7 +2,7 @@ import test from 'tape';
 import deepEqual from 'deep-equal-json';
 import inspect from 'object-inspect';
 
-import AXObjectRoleMap from 'axobject-query/src/AXObjectRoleMap';
+import AXObjectRoleMap from '../../src/AXObjectRoleMap.js';
 
 const entriesList = [
   ["AlertDialogRole", [{"name": "alertdialog"}]],
