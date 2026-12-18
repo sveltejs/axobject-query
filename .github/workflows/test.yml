@@ -6,7 +6,7 @@ jobs:
   tests:
     uses: ljharb/actions/.github/workflows/node.yml@32a09e8b5346216e84d4cdf4769c70af9903b536
     with:
-      range: '>= 18'
+      range: '>= 22'
       type: majors
       command: npm run tests-only
 
