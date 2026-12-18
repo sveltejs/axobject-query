@@ -196,9 +196,6 @@ importers:
       mock-property:
         specifier: ^1.1.0
         version: 1.1.2
-      nyc:
-        specifier: ^10.3.2
-        version: 10.3.2
       object-inspect:
         specifier: ^1.13.2
         version: 1.14.0
@@ -1214,38 +1211,6 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  nyc@10.3.2:
-    resolution: {integrity: sha512-Fa63gHmF/mkDaKbR629i+t+Rx05xOa53d9QD2RuEVGsjSODLH1varknPEEVI/uGGzWbxRaeTxbFEVm6sdrN2tQ==}
-    hasBin: true
-    bundledDependencies:
-      - archy
-      - arrify
-      - caching-transform
-      - convert-source-map
-      - debug-log
-      - default-require-extensions
-      - find-cache-dir
-      - find-up
-      - foreground-child
-      - glob
-      - istanbul-lib-coverage
-      - istanbul-lib-hook
-      - istanbul-lib-instrument
-      - istanbul-lib-report
-      - istanbul-lib-source-maps
-      - istanbul-reports
-      - md5-hex
-      - merge-source-map
-      - micromatch
-      - mkdirp
-      - resolve-from
-      - rimraf
-      - signal-exit
-      - spawn-wrap
-      - test-exclude
-      - yargs
-      - yargs-parser
-
   object-inspect@1.14.0:
     resolution: {integrity: sha512-IVgHNlp/jwQX271+Xzoq9LZNTWXxZK+cEOrGBOBxXNbn7fapnZ+Ts6TVMgNOuAezwG2wdtnMX97tTPK6VEnuOQ==}
     engines: {node: '>= 0.4'}
@@ -2210,8 +2175,6 @@ snapshots:
     optional: true
 
   natural-compare@1.4.0: {}
-
-  nyc@10.3.2: {}
 
   object-inspect@1.14.0: {}
 
