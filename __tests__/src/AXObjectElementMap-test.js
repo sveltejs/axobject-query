@@ -30,7 +30,10 @@ const entries_list = [
 	['FigureRole', [{ name: 'figure' }]],
 	['FooterRole', [{ name: 'footer' }]],
 	['FormRole', [{ name: 'form' }]],
-	['HeadingRole', [{ name: 'h1' }, { name: 'h2' }, { name: 'h3' }, { name: 'h4' }, { name: 'h5' }, { name: 'h6' }]],
+	[
+		'HeadingRole',
+		[{ name: 'h1' }, { name: 'h2' }, { name: 'h3' }, { name: 'h4' }, { name: 'h5' }, { name: 'h6' }]
+	],
 	['IframeRole', [{ name: 'iframe' }]],
 	['ImageMapRole', [{ attributes: [{ name: 'usemap' }], name: 'img' }]],
 	['ImageRole', [{ name: 'img' }]],
@@ -64,7 +67,10 @@ const entries_list = [
 	['SwitchRole', [{ attributes: [{ name: 'type', value: 'checkbox' }], name: 'input' }]],
 	['TableRole', [{ name: 'table' }]],
 	['TextAreaRole', [{ name: 'textarea' }]],
-	['TextFieldRole', [{ name: 'input' }, { attributes: [{ name: 'type', value: 'text' }], name: 'input' }]],
+	[
+		'TextFieldRole',
+		[{ name: 'input' }, { attributes: [{ name: 'type', value: 'text' }], name: 'input' }]
+	],
 	['TimeRole', [{ name: 'time' }]],
 	['VideoRole', [{ name: 'video' }]]
 ];

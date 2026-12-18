@@ -10,7 +10,10 @@ const entries_list = [
 	[{ name: 'canvas' }, ['CanvasRole']],
 	[{ name: 'caption' }, ['CaptionRole']],
 	[{ name: 'td' }, ['CellRole']],
-	[{ attributes: [{ name: 'type', value: 'checkbox' }], name: 'input' }, ['CheckBoxRole', 'SwitchRole']],
+	[
+		{ attributes: [{ name: 'type', value: 'checkbox' }], name: 'input' },
+		['CheckBoxRole', 'SwitchRole']
+	],
 	[{ attributes: [{ name: 'type', value: 'color' }], name: 'input' }, ['ColorWellRole']],
 	[{ name: 'th' }, ['ColumnHeaderRole']],
 	[{ name: 'select' }, ['ComboBoxRole', 'ListBoxRole']],
