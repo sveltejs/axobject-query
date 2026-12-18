@@ -1,3 +1,4 @@
+// Modified from https://github.com/A11yance/axobject-query
 import { readFileSync } from 'node:fs';
 import { expect, test } from 'vitest';
 import AXObjects from '../../src/AXObjectsMap.js';

@@ -405,6 +405,14 @@ HTML elements are mapped to their related AXConcepts concepts.
 ];
 ```
 
+## Acknowledgments
+
+We want to thank [J. Renée Beach](https://github.com/jessebeach) and the other [contributors](https://github.com/A11yance/axobject-query/graphs/contributors) for their original work on [`axobject-query`](https://github.com/A11yance/axobject-query), which this package is forked from.
+
+This fork modifies the original: the source is plain JavaScript with JSDoc types instead of Flow, and the package ships as ESM only, with no build step. Files changed from the original say so in their first comment.
+
 ## License
 
 Copyright (c) 2021 A11yance
+
+Copyright (c) 2026 The Svelte Team

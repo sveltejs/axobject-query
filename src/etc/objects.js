@@ -1,3 +1,4 @@
+// Modified from https://github.com/A11yance/axobject-query
 /** @type {import('../types.js').AXObjectDefinitions} */
 const objects = [
   ['AbbrRole', {

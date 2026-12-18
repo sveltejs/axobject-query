@@ -1,3 +1,4 @@
+// Modified from https://github.com/A11yance/axobject-query
 /** @import { AXObjectModelRelationConcept, AXObjectModelRelationConceptAttribute, AXObjectName } from './types.js' */
 import { create_map } from './util/create_map.js';
 import AXObjects from './AXObjectsMap.js';
