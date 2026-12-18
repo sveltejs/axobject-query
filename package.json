@@ -15,7 +15,7 @@
   "scripts": {
     "lint": "oxfmt --check . && eslint && pnpm change check",
     "format": "oxfmt .",
-    "types": "tsc && tsc -p __tests__",
+    "types": "tsc && tsc -p scripts && tsc -p __tests__",
     "pretest": "pnpm lint && pnpm types",
     "tests-only": "vitest run",
     "test": "npm run tests-only",
