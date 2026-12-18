@@ -1,19 +1,19 @@
 # AXObject Query
 
-![CI](https://github.com/A11yance/axobject-query/workflows/CI/badge.svg)
+![CI](https://github.com/sveltejs/axobject-query/actions/workflows/test.yml/badge.svg)
 
 Approximate model of the [Chrome AXObject](https://cs.chromium.org/chromium/src/third_party/WebKit/Source/modules/accessibility/AXObject.h).
 
 The project attempts to map the AXObject concepts to the [WAI-ARIA 1.1 Roles Model](https://www.w3.org/TR/wai-aria-1.1/#roles) so that a complete representation of the semantic HTML layer, as it is exposed assistive technology, can be obtained.
 
-CDN URL: <https://unpkg.com/axobject-query>
+CDN URL: <https://unpkg.com/@sveltejs/axobject-query>
 
 ## Utilities
 
 ### AXObjects
 
 ```javascript
-import { AXObjects } from 'axobject-query';
+import { AXObjects } from '@sveltejs/axobject-query';
 ```
 
 #### Interface
@@ -167,7 +167,7 @@ The `type` field is a loose association of an AXObject to the `window`, `structu
 ### AXObject to Element
 
 ```javascript
-import { AXObjectElements } from 'axobject-query';
+import { AXObjectElements } from '@sveltejs/axobject-query';
 ```
 
 AXObjects are mapped to their related HTML concepts, which may require attributes (in the case of inputs) to obtain the correct association.
@@ -240,7 +240,7 @@ AXObjects are mapped to their related HTML concepts, which may require attribute
 ### AXObject to Role
 
 ```javascript
-import { AXObjectRoles } from 'axobject-query';
+import { AXObjectRoles } from '@sveltejs/axobject-query';
 ```
 
 AXObjects are mapped to their related ARIA concepts..
@@ -322,7 +322,7 @@ AXObjects are mapped to their related ARIA concepts..
 ### Element to AXObject
 
 ```javascript
-import { elementAXObjects } from 'axobject-query';
+import { elementAXObjects } from '@sveltejs/axobject-query';
 ```
 
 HTML elements are mapped to their related AXConcepts concepts.

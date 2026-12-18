@@ -1,6 +1,6 @@
 {
-  "name": "axobject-query",
-  "version": "4.1.0",
+  "name": "@sveltejs/axobject-query",
+  "version": "1.0.0",
   "description": "Programmatic access to information about the AXObject Model",
   "main": "lib/index.js",
   "files": [
@@ -17,21 +17,23 @@
     "build:tests": "npm run build && rimraf __tests-built__ && BABEL_ENV=test babel __tests__ --out-dir __tests-built__",
     "tests-built": "nyc tape '__tests-built__/**/*.js'",
     "tests-only": "nyc tape -r @babel/register '__tests__/**/*.js'",
-    "prepack": "npm run build"
+    "prepack": "npm run build",
+    "changeset:version": "node .changeset/links.js && pnpm version -r --no-git-checks && node .changeset/verify.js",
+    "changeset:publish": "pnpm publish -r --access public --no-git-checks --report-summary; status=$?; jq -c '.publishedPackages[] | {type: \"git-tag\", packageName: .name, tag: \"\\(.name)@\\(.version)\"}' pnpm-publish-summary.json >> \"$CHANGESETS_OUTPUT\" && exit $status"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/A11yance/axobject-query.git"
+    "url": "git+https://github.com/sveltejs/axobject-query.git"
   },
   "keywords": [
     "accessibility"
   ],
-  "author": "Jesse Beach <splendidnoise@gmail.com>",
+  "author": "Jesse Beach and the Svelte team",
   "license": "Apache-2.0",
   "bugs": {
-    "url": "https://github.com/A11yance/axobject-query/issues"
+    "url": "https://github.com/sveltejs/axobject-query/issues"
   },
-  "homepage": "https://github.com/A11yance/axobject-query#readme",
+  "homepage": "https://github.com/sveltejs/axobject-query#readme",
   "devDependencies": {
     "@babel/cli": "^7.25.6",
     "@babel/core": "^7.25.2",
@@ -64,5 +66,6 @@
   ],
   "engines": {
     "node": ">= 0.4"
-  }
+  },
+  "packageManager": "pnpm@12.21.0+sha512.66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0"
 }
