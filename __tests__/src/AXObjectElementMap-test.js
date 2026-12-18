@@ -2,7 +2,7 @@ import test from 'tape';
 import inspect from 'object-inspect';
 import deepEqual from 'deep-equal-json';
 
-import AXObjectElementMap from 'axobject-query/src/AXObjectElementMap';
+import AXObjectElementMap from '../../src/AXObjectElementMap.js';
 
 const entriesList = [
   ["AbbrRole", [{"name": "abbr"}]],

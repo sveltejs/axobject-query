@@ -1,9 +1,4 @@
-import AXObjectElementMap from './AXObjectElementMap';
-import AXObjectRoleMap from './AXObjectRoleMap';
-import AXObjectsMap from './AXObjectsMap';
-import elementAXObjectMap from './elementAXObjectMap';
-
-export const AXObjectElements = AXObjectElementMap;
-export const AXObjectRoles = AXObjectRoleMap;
-export const AXObjects = AXObjectsMap;
-export const elementAXObjects = elementAXObjectMap;
+export { default as AXObjectElements } from './AXObjectElementMap.js';
+export { default as AXObjectRoles } from './AXObjectRoleMap.js';
+export { default as AXObjects } from './AXObjectsMap.js';
+export { default as elementAXObjects } from './elementAXObjectMap.js';

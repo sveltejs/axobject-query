@@ -1,70 +1,28 @@
+/** @import { AXObjectModelRelationConcept, AXObjectName } from './types.js' */
+import { create_map } from './util/create_map.js';
+import AXObjects from './AXObjectsMap.js';
+
 /**
- * @flow
+ * Lists each AXObject with the HTML concepts related to it
  */
+function axobject_elements() {
+	/** @type {Array<[AXObjectName, AXObjectModelRelationConcept[]]>} */
+	const entries = [];
 
-import iterationDecorator from "./util/iterationDecorator";
-import AXObjects from './AXObjectsMap';
+	for (const [name, definition] of AXObjects.entries()) {
+		for (const relation of definition.relatedConcepts) {
+			if (relation.module !== 'HTML' || !relation.concept) continue;
 
-type TAXObjectElementTuple = [AXObjectName, Array<AXObjectModelRelationConcept>];
-type TAXObjectElements = Array<TAXObjectElementTuple>;
+			let entry = entries.find(([key]) => key === name);
+			if (!entry) {
+				entry = [name, []];
+				entries.push(entry);
+			}
+			entry[1].push(relation.concept);
+		}
+	}
 
-const AXObjectElements: TAXObjectElements = [];
-
-for (let [name, def] of AXObjects.entries()) {
-  const relatedConcepts = def.relatedConcepts;
-  if (Array.isArray(relatedConcepts)) {
-    relatedConcepts.forEach((
-      relation,
-    ): void => {
-      if (relation.module === 'HTML') {
-        const concept = relation.concept;
-        if (concept) {
-          let index = AXObjectElements.findIndex(([key]) => key === name);
-          if (index === -1) {
-            AXObjectElements.push([name, []]);
-            index = AXObjectElements.length - 1;
-          }
-          AXObjectElements[index][1].push(concept);
-        }
-      }
-    });
-  }
+	return entries;
 }
 
-const AXObjectElementMap: TAXObjectQueryMap<
-  TAXObjectElements,
-  AXObjectName,
-  Array<AXObjectModelRelationConcept>,
-> = {
-  entries: function (): TAXObjectElements {
-    return AXObjectElements;
-  },
-  forEach: function (
-    fn: (Array<AXObjectModelRelationConcept>, AXObjectName, TAXObjectElements) => void,
-    thisArg: any = null,
-  ): void {
-    for (let [key, values] of AXObjectElements) {
-      fn.call(thisArg, values, key, AXObjectElements);
-    }
-  },
-  get: function (key: AXObjectName): ?Array<AXObjectModelRelationConcept> {
-    const item = AXObjectElements.find(tuple => (tuple[0] === key) ? true : false);
-    return item && item[1];
-  },
-  has: function (key: AXObjectName): boolean {
-    return !!AXObjectElementMap.get(key);
-  },
-  keys: function (): Array<AXObjectName> {
-    return AXObjectElements.map(([key]) => key);
-  },
-  values: function (): Array<Array<AXObjectModelRelationConcept>> {
-    return AXObjectElements.map(([, values]) => values);
-  },
-};
-
-export default (
-  iterationDecorator(
-    AXObjectElementMap,
-    AXObjectElementMap.entries(),
-  ): TAXObjectQueryMap<TAXObjectElements, AXObjectName, Array<AXObjectModelRelationConcept>>
-);
+export default /*#__PURE__*/ create_map(/*#__PURE__*/ axobject_elements());
