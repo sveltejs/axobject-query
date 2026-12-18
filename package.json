@@ -2,6 +2,7 @@
   "name": "@sveltejs/axobject-query",
   "version": "1.0.0",
   "description": "Programmatic access to information about the AXObject Model",
+  "type": "module",
   "main": "lib/index.js",
   "files": [
     "lib"
