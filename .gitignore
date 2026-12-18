@@ -1,10 +1,4 @@
 node_modules/
-lib/
-reports/
-docs/
-.nyc_output/
-coverage/
-__tests-built__/
 
 # Only apps should have lockfiles
 npm-shrinkwrap.json
