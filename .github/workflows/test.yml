@@ -6,11 +6,9 @@ jobs:
   tests:
     uses: ljharb/actions/.github/workflows/node.yml@32a09e8b5346216e84d4cdf4769c70af9903b536
     with:
-      range: '>= 0.8'
+      range: '>= 18'
       type: majors
-      build-command: npm run build:tests
-      build-output-dir: __tests-built__,lib
-      command: npm run tests-built
+      command: npm run tests-only
 
   types:
     name: Type checking
