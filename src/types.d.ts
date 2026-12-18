@@ -1,3 +1,4 @@
+// Modified from https://github.com/A11yance/axobject-query
 export interface AXObjectModelDefinition {
 	relatedConcepts: AXObjectModelRelation[];
 	type: 'window' | 'structure' | 'widget' | 'generic';

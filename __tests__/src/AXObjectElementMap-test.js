@@ -1,3 +1,4 @@
+// Modified from https://github.com/A11yance/axobject-query
 import { expect, test } from 'vitest';
 import AXObjectElements from '../../src/AXObjectElementMap.js';
 

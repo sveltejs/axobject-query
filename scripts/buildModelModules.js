@@ -1,10 +1,15 @@
 #!/usr/bin/env node
 
+// Modified from https://github.com/A11yance/axobject-query
+
 // Generates src/etc/objects.js from scripts/axmodel.json
 
 import fs from 'node:fs';
 
 const out_file = 'src/etc/objects.js';
+
+// Apache-2.0 section 4(b) requires changed files to say so
+const notice = '// Modified from https://github.com/A11yance/axobject-query';
 
 /** @type {Record<string, Record<string, unknown>>} */
 const objects = JSON.parse(fs.readFileSync('scripts/axmodel.json', 'utf8'));
@@ -12,6 +17,7 @@ const objects = JSON.parse(fs.readFileSync('scripts/axmodel.json', 'utf8'));
 // All objects go in one module, because loading one file per object is
 // slower to import, as sveltejs/aria-query#30 measured for its roles
 const content = [
+	notice,
 	"/** @type {import('../types.js').AXObjectDefinitions} */",
 	'const objects = [',
 	...Object.keys(objects).map(
